@@ -19,6 +19,9 @@ p {
   color: rgb(85, 85, 85);
 }
 
+.text-container {
+  text-align: left;
+}
 /* TRANSITION */
 
 a,
@@ -150,10 +153,10 @@ a:hover {
 
 section {
   padding-top: 4vh;
-  height: 96vh;
+  min-height: 96vh;
+  height: auto;
   margin: 0 10rem;
   box-sizing: border-box;
-  min-height: fit-content;
 }
 
 .section-container {
@@ -429,4 +432,17 @@ footer {
 
 footer p {
   text-align: center;
+}
+
+.organization-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 1.5rem;
+  padding: 8px;
+  background-color: white;
+  border-radius: 10px;
+  box-sizing: border-box;
+  flex-shrink: 0;
 }

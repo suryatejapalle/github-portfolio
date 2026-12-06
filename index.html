@@ -14,6 +14,7 @@
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
@@ -30,6 +31,7 @@
         </div>
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#education" onclick="toggleMenu()">Education</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
@@ -71,6 +73,7 @@
         </div>
       </div>
     </section>
+    
     <section id="about">
       <p class="section__text__p1">Get To Know More</p>
       <h1 class="title">About Me</h1>
@@ -91,7 +94,13 @@
                 class="icon"
               />
               <h3>Experience</h3>
-              <p>June 2021 - Jul 2022  [1.2 years] <br />Tata Consultancy Services</p>
+              <p>
+                Feb 2025 - Present<br />
+                Department of Water Resources
+                <br /><br />
+                Jun 2021 - Jul 2022<br />
+                Tata Consultancy Services
+              </p>
             </div>
             <div class="details-container">
               <img
@@ -100,15 +109,40 @@
                 class="icon"
               />
               <h3>Education</h3>
-              <p>B.Tech. Bachelors Degree<br />M.Sc. Masters Degree</p>
+              <p>
+                M.S. Software Engineering<br />
+                San Jose State University
+                <br /><br />
+                B.Tech. Computer Science<br />
+                Institute of Aeronautical Engineering
+              </p>
             </div>
           </div>
           <div class="text-container">
             <p>
-              First of all, I thank you for reaching out my portfolio!<br>
-              Excited Software Engineering Master's Student at San Jose State University.
-              Passionate about learning new technologies, enhancing my skill set, and building connections in the tech world! <br>
-              Previously at TCS since June 2021, I contributed to the C+AI Accessibility project in the Microsoft domain. My role involved testing applications for accessibility, ensuring they cater to users with disabilities. The satisfaction derived from making technology more inclusive is my driving force.
+              Welcome to my portfolio! I'm a Software Developer passionate
+              about building reliable, scalable, and user-focused applications.
+              I hold a Master's degree in Software Engineering from San Jose
+              State University.
+
+              Currently, I work as a Solutions Developer (Information
+              Technology Specialist I) at the California Department of Water
+              Resources, where I contribute to the development, testing,
+              validation, and maintenance of environmental scientific
+              applications.
+
+              Previously, I worked as an Assistant System Engineer at Tata
+              Consultancy Services, contributing to Microsoft's C+AI
+              Accessibility project. Within eight months, I was promoted to
+              Sub-Team Lead, managing a team of 10 members and collaborating
+              with cross-functional teams to improve application accessibility
+              and usability in alignment with WCAG standards.
+
+              I enjoy solving complex problems, exploring emerging
+              technologies, continuously enhancing my technical skills,
+              and building impactful software solutions. I'm passionate
+              about making technology more accessible, efficient, and
+              inclusive.
             </p>
           </div>
         </div>
@@ -120,12 +154,79 @@
         onclick="location.href='./#experience'"
       />
     </section>
+
+    <section id="experience">
+      <p class="section__text__p1">Explore My Professional Journey</p>
+      <h1 class="title">Professional Experience</h1>
+
+      <div class="experience-details-container">
+        <div class="about-containers">
+
+          <!-- Department of Water Resources -->
+          <div class="details-container">
+
+            <img
+              src="./assets/DWR.jpg"
+              alt="Department of Water Resources"
+              class="organization-img"
+            />
+            <h2 class="experience-sub-title">
+              Solutions Developer (Information Technology Specialist I)
+            </h2>
+            <h3>Department of Water Resources</h3>
+            <p>Sacramento, California</p>
+            <p><strong>Feb 2025 - Present</strong></p>
+
+            <div class="text-container">
+              <p>
+                Perform Software Development Lifecycle (SDLC) activities for environmental scientific applications within the Division of Integrated Science and Engineering (DISE), including application testing, validation, maintenance, and support. Support application development and system analysis by reviewing requirements, identifying defects, validating functionality, and collaborating with technical teams to improve application reliability and performance. Perform data validation and testing of complex environmental data portfolios to maintain data accuracy, integrity, and quality across applications. Collaborate with cross-functional teams to investigate issues and implement effective solutions while following departmental IT policies, security requirements, and software development standards and maintaining application documentation and quality deliverables.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tata Consultancy Services -->
+          <div class="details-container">
+            <img
+              src="./assets/TCS.jpg"
+              alt="Tata Consultancy Services"
+              class="organization-img"
+            />
+            <h2 class="experience-sub-title">
+              Assistant System Engineer
+            </h2>
+            <h3>Tata Consultancy Services</h3>
+            <p>Hyderabad, India</p>
+            <p><strong>Jun 2021 - Jul 2022</strong></p>
+
+            <div class="text-container">
+              <p>
+                Worked on the C+AI Accessibility project to improve application accessibility for users with disabilities using Microsoft Azure DevOps Server and Kusto Database. Promoted to Sub-Team Lead within 8 months, managing a team of 10 members and collaborating with cross-functional teams to resolve accessibility issues. Applied WCAG accessibility standards to improve enterprise application usability and inclusivity. Conducted debugging and root cause analysis to resolve production issues, improve application stability, and participated in code reviews and testing to ensure high-quality deliverables and timely project completion.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#education'"
+      />
+    </section>
+
     <section id="education">
       <p class="section__text__p1">Explore My</p>
       <h1 class="title">Education</h1>
       <div class="experience-details-container">
         <div class="about-containers">
           <div class="details-container">
+            <img
+              src="./assets/SJSU.jpg"
+              alt="San Jose State University"
+              class="organization-img"
+            />
             <h2 class="experience-sub-title">Master of Science</h2>
             <div class="article-container">
               <article>
@@ -175,6 +276,11 @@
             </div>
           </div>
           <div class="details-container">
+            <img
+              src="./assets/IARE.jpg"
+              alt="Institute of Aeronautical Engineering"
+              class="organization-img"
+            />
             <h2 class="experience-sub-title">Bachelor of Technology</h2>
             <div class="article-container">
               <article>
@@ -332,7 +438,7 @@
             alt="Email icon"
             class="icon contact-icon email-icon"
           />
-          <p><a href="mailto:examplemail@gmail.com">suryateja.palle@sjsu.edu</a></p>
+          <p><a href="mailto:examplemail@gmail.com">suryagoudpalle@gmail.com</a></p>
         </div>
         <div class="contact-info-container">
           <img
@@ -349,6 +455,7 @@
         <div class="nav-links-container">
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
